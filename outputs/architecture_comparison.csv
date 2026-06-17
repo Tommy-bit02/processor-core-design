@@ -1,0 +1,5 @@
+brand,architecture,transistors_B,core_count,nm_node,tdp_watts,ipc_gain_pct,ai_tops,price_usd,lifespan_yrs
+AMD,Chiplet x86 Zen5,16.0,16,4,170,25,50,449,4.5
+Apple,Unified Memory ARM,25.0,12,3,30,40,38,1299,6.2
+Intel,Hybrid x86 Tiled,25.0,20,3,125,18,47,349,3.8
+Qualcomm,ARM Snapdragon Elite,9.0,12,4,23,35,45,999,4.8

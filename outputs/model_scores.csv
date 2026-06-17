@@ -1,0 +1,3 @@
+Model,Accuracy,CV_Score
+Logistic Regression,0.33625,0.33574999999999994
+Random Forest,0.3575,0.3465
